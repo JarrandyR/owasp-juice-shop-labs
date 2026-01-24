@@ -88,3 +88,13 @@ and obtain a valid JSON Web Token (JWT), resulting in full unauthorized access.
 
 This issue represents a critical risk due to complete compromise of application
 authentication and authorization mechanisms.
+
+## Skills Demonstrated
+
+- Identification of authentication decision points
+- SQL injection exploitation (logic-based)
+- Burp Suite Proxy and Repeater usage
+- JWT-based authentication analysis
+- Vulnerability impact assessment
+- Professional security documentation
+
