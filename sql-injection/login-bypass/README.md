@@ -12,8 +12,7 @@ The goal is to document an end-to-end methodology (identify → test → exploit
 ## Walkthroughs (Step-by-step)
 
 1. [01 — Authentication Bypass (Logic-Based SQLi)](./labwalkthrough-01-auth-bypass.md)
-2. [02 — Data Extraction (UNION-Based SQLi)](./labwalkthrough-02-union-data-extraction.md)
-3. [03 — Blind SQL Injection (Boolean/Time-Based)](./labwalkthrough-03-blind-sqli.md)
+2. [02 — Data Extraction (UNION-Based SQLi)](./labwalkthrough-02-union-data-extraction.md)-[03 — Blind SQL Injection (Boolean/Time-Based)](./labwalkthrough-03-blind-sqli.md)
 
 
 SQL Injection Authentication Bypass
@@ -115,4 +114,14 @@ authentication and authorization mechanisms.
 - JWT-based authentication analysis
 - Vulnerability impact assessment
 - Professional security documentation
+
+
+
+
+
+
+### Baseline Search Behavior
+The `/rest/products/search` endpoint was isolated in Burp Repeater to observe normal behavior.  
+A request with an empty or benign query returns a 200 OK response containing product data in JSON format, confirming server-side database interaction.
+
 
