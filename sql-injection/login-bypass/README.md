@@ -41,3 +41,20 @@ be possible to manipulate the query logic to force a true condition and bypass a
 A successful SQL injection caused the application to issue a valid JWT.
 Subsequent requests using this token were treated as authenticated,
 confirming a complete authentication bypass.
+
+## Mitigation & Remediation
+
+This vulnerability exists because user-supplied input is directly incorporated
+into a SQL query without proper parameterization.
+
+To prevent SQL injection vulnerabilities of this type, the following controls
+must be implemented:
+
+### 1. Use Parameterized Queries (Prepared Statements)
+
+User input should never be concatenated into SQL strings.
+Instead, use parameterized queries where input is treated strictly as data.
+
+**Example (secure):**
+```sql
+SELECT * FROM Users WHERE email = ? AND password = ?
