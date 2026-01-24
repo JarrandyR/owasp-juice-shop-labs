@@ -310,8 +310,6 @@ This makes your lab:
 
 # STEP 10 — RISK & IMPACT (THINK LIKE A CONSULTANT)
 
-Add this:
-
 ```md
 ## Impact
 
