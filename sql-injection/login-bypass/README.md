@@ -1,1 +1,43 @@
+# SQL Injection – Authentication Bypass  
+**Application:** OWASP Juice Shop
 
+## Goal
+Demonstrate how improper handling of user-controlled input in a login form can allow an attacker to bypass authentication by altering SQL query logic.
+
+## Environment
+- OWASP Juice Shop (Docker, local)
+- Kali Linux
+- Burp Suite Community Edition
+
+## Vulnerability Type
+- SQL Injection
+- Authentication Bypass
+
+## Burp Request Classification
+
+During testing, requests were categorized using Burp Suite highlights to separate signal from noise:
+
+- **Red:** Authentication and authorization decision points
+- **Blue:** Background or informational requests
+- **Orange:** User-controlled input affecting backend logic
+- **Green:** Successful exploitation or confirmed state changes
+
+This approach helps quickly identify high-impact targets during testing.
+### Baseline Authentication Test
+
+The `/rest/user/login` endpoint was isolated in Burp Repeater to establish baseline behavior.
+A login attempt with invalid credentials consistently returned HTTP 401, confirming expected authentication failure behavior.
+
+### SQL Injection Hypothesis
+
+The `/rest/user/login` endpoint appears to pass user-supplied `email` and `password`
+directly into a SQL `WHERE` clause. If SQL syntax is accepted in these fields, it may
+be possible to manipulate the query logic to force a true condition and bypass authentication.
+
+<img width="350" height="379" alt="image" src="https://github.com/user-attachments/assets/f8ed698e-9796-482f-9116-12050d70a0e7" />
+
+### Authentication Bypass Result
+
+A successful SQL injection caused the application to issue a valid JWT.
+Subsequent requests using this token were treated as authenticated,
+confirming a complete authentication bypass.
