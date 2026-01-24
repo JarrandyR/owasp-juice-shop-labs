@@ -9,6 +9,13 @@ This lab is a consolidated SQL injection walkthrough that covers:
 
 The goal is to document an end-to-end methodology (identify → test → exploit → verify → remediate) in a single place.
 
+## Walkthroughs (Step-by-step)
+
+1. [01 — Authentication Bypass (Logic-Based SQLi)](./labwalkthrough-01-auth-bypass.md)
+2. [02 — Data Extraction (UNION-Based SQLi)](./labwalkthrough-02-union-data-extraction.md)
+3. [03 — Blind SQL Injection (Boolean/Time-Based)](./labwalkthrough-03-blind-sqli.md)
+
+
 SQL Injection Authentication Bypass
 
 **Category:** Web Application Security  
