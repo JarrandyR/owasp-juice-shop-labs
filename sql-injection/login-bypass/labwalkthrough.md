@@ -181,7 +181,7 @@ Understand what the backend is probably doing with your input.
 
 If you don’t understand this, payloads are just memorization.
 
-5.1 What the backend is likely doing (mental model)
+What the backend is likely doing (mental model)
 
 When you send this:
 
