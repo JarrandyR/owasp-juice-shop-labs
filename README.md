@@ -30,3 +30,10 @@ This approach helps quickly identify high-impact targets during testing.
 The `/rest/user/login` endpoint was isolated in Burp Repeater to establish baseline behavior.
 A login attempt with invalid credentials consistently returned HTTP 401, confirming expected authentication failure behavior.
 
+### SQL Injection Hypothesis
+
+The `/rest/user/login` endpoint appears to pass user-supplied `email` and `password`
+directly into a SQL `WHERE` clause. If SQL syntax is accepted in these fields, it may
+be possible to manipulate the query logic to force a true condition and bypass authentication.
+
+
