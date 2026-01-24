@@ -69,8 +69,9 @@ must be implemented:
 User input should never be concatenated into SQL strings.
 Instead, use parameterized queries where input is treated strictly as data.
 
+
 **Example (secure):**
-```sql
+``sql
 SELECT * FROM Users WHERE email = ? AND password = ?
 
 
@@ -93,6 +94,7 @@ Limiting permissions reduces impact if injection occurs.
 
 Authentication logic should be isolated and standardized to reduce the likelihood
 of insecure custom implementations.
+
 
 
 
