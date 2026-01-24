@@ -36,4 +36,9 @@ The `/rest/user/login` endpoint appears to pass user-supplied `email` and `passw
 directly into a SQL `WHERE` clause. If SQL syntax is accepted in these fields, it may
 be possible to manipulate the query logic to force a true condition and bypass authentication.
 
+<img width="350" height="379" alt="image" src="https://github.com/user-attachments/assets/f8ed698e-9796-482f-9116-12050d70a0e7" />
+
+
+
+
 
