@@ -1,17 +1,14 @@
-# SQL Injection – Authentication Bypass  
-**Application:** OWASP Juice Shop
+# SQL Injection Authentication Bypass — OWASP Juice Shop
+
+**Category:** Web Application Security  
+**Vulnerability:** SQL Injection (Authentication Bypass)  
+**Severity:** Critical  
+**Tools:** Burp Suite, Browser  
+**Environment:** OWASP Juice Shop (Local)
+
 
 ## Goal
 Demonstrate how improper handling of user-controlled input in a login form can allow an attacker to bypass authentication by altering SQL query logic.
-
-## Environment
-- OWASP Juice Shop (Docker, local)
-- Kali Linux
-- Burp Suite Community Edition
-
-## Vulnerability Type
-- SQL Injection
-- Authentication Bypass
 
 ## Burp Request Classification
 
