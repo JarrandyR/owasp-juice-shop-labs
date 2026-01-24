@@ -38,6 +38,14 @@ be possible to manipulate the query logic to force a true condition and bypass a
 
 <img width="350" height="379" alt="image" src="https://github.com/user-attachments/assets/f8ed698e-9796-482f-9116-12050d70a0e7" />
 
+### Authentication Bypass Result
+
+A successful SQL injection caused the application to issue a valid JWT.
+Subsequent requests using this token were treated as authenticated,
+confirming a complete authentication bypass.
+
+
+
 
 
 
