@@ -58,3 +58,24 @@ Instead, use parameterized queries where input is treated strictly as data.
 **Example (secure):**
 ```sql
 SELECT * FROM Users WHERE email = ? AND password = ?
+
+
+2. Avoid Dynamic SQL for Authentication Logic
+
+Authentication logic should never rely on dynamically constructed SQL queries.
+ORMs or query builders that enforce parameterization should be used where possible.
+
+3. Implement Server-Side Input Validation
+
+While input validation alone is not sufficient to stop SQL injection, it should
+be used to enforce expected formats (e.g., valid email syntax).
+
+4. Apply Least-Privilege Database Permissions
+
+The database user used by the application should not have excessive privileges.
+Limiting permissions reduces impact if injection occurs.
+
+5. Centralized Authentication Handling
+
+Authentication logic should be isolated and standardized to reduce the likelihood
+of insecure custom implementations.
