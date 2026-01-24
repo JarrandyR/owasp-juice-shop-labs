@@ -125,3 +125,14 @@ The `/rest/products/search` endpoint was isolated in Burp Repeater to observe no
 A request with an empty or benign query returns a 200 OK response containing product data in JSON format, confirming server-side database interaction.
 
 
+We merged Labs 2 + 3 into one continuous exploitation flow during the search-based SQLi work.
+
+Here’s the clean mapping 
+
+Original Lab	What you did	Status
+01 – Auth Bypass	-Login SQLi (OR 1=1)	 Completed
+02 – UNION Data Extraction	-UNION attempts + SQLite errors	Completed
+03 – Blind SQLi	-Boolean TRUE/FALSE + error behavior	 Completed
+Search-based SQLi	-Error-based → boolean confirmation	 Completed
+
+
