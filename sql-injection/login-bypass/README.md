@@ -1,4 +1,15 @@
-# SQL Injection Authentication Bypass — OWASP Juice Shop
+# SQL Injection Master Lab — Auth Bypass, Data Extraction, Blind SQLi (OWASP Juice Shop)
+
+## Scope of This Master Lab
+This lab is a consolidated SQL injection walkthrough that covers:
+
+1. **Authentication Bypass (Logic-Based SQLi)** — obtain unauthorized access by altering query logic.
+2. **Data Extraction (UNION-Based SQLi)** — demonstrate how SQLi can expose sensitive database data.
+3. **Blind SQL Injection (Boolean/Time-Based)** — confirm exploitation when the app does not return visible errors or data.
+
+The goal is to document an end-to-end methodology (identify → test → exploit → verify → remediate) in a single place.
+
+SQL Injection Authentication Bypass
 
 **Category:** Web Application Security  
 **Vulnerability:** SQL Injection (Authentication Bypass)  
