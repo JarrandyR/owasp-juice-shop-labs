@@ -76,3 +76,15 @@ Limiting permissions reduces impact if injection occurs.
 
 Authentication logic should be isolated and standardized to reduce the likelihood
 of insecure custom implementations.
+
+
+
+## Executive Summary
+
+A SQL injection vulnerability was identified in the authentication mechanism
+of the OWASP Juice Shop application. By manipulating user-supplied input within
+the login request, it was possible to bypass authentication controls entirely
+and obtain a valid JSON Web Token (JWT), resulting in full unauthorized access.
+
+This issue represents a critical risk due to complete compromise of application
+authentication and authorization mechanisms.
