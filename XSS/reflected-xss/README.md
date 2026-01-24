@@ -56,7 +56,7 @@ Payload:
 html
 Copy code
 
-"<img src=x onerror=alert(1)>"
+'img src=x onerror=alert(1)'
 
 Observed behavior:
 
